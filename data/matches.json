@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:05:48+00:00",
+  "updated": "2026-12-10T12:29:47+00:00",
   "matches": [
     {
       "team": "kings",
@@ -2570,6 +2570,15 @@
       "source": "NHL"
     },
     {
+      "team": "arsenal",
+      "date": "2026-11-24",
+      "opponent": "Borussia Dortmund",
+      "city": "London",
+      "competition": "Champions League",
+      "homeAway": "home",
+      "source": "https://www.uefa.com/uefachampionsleague/match/2049627--arsenal-vs-b-dortmund/"
+    },
+    {
       "team": "frisk",
       "date": "2026-11-24",
       "opponent": "Sparta",
@@ -2592,6 +2601,15 @@
       "opponent": "New York Rangers",
       "city": "Buffalo",
       "source": "NHL"
+    },
+    {
+      "team": "united",
+      "date": "2026-11-25",
+      "opponent": "Sporting CP",
+      "city": "Lisboa",
+      "competition": "Champions League",
+      "homeAway": "away",
+      "source": "https://www.uefa.com/uefachampionsleague/match/2049637--sporting-cp-vs-man-utd/"
     },
     {
       "team": "viking",
@@ -2817,6 +2835,15 @@
       "source": "NHL"
     },
     {
+      "team": "united",
+      "date": "2026-12-08",
+      "opponent": "Leipzig",
+      "city": "Manchester",
+      "competition": "Champions League",
+      "homeAway": "home",
+      "source": "https://www.uefa.com/uefachampionsleague/match/2049647--man-utd-vs-leipzig/"
+    },
+    {
       "team": "viking",
       "date": "2026-12-08",
       "opponent": "Feyenoord",
@@ -2824,6 +2851,15 @@
       "homeAway": "home",
       "competition": "Champions League 2026/27",
       "source": "vikingfotball.no/resultater; uefa.com"
+    },
+    {
+      "team": "arsenal",
+      "date": "2026-12-09",
+      "opponent": "Real Madrid",
+      "city": "London",
+      "competition": "Champions League",
+      "homeAway": "home",
+      "source": "https://www.uefa.com/uefachampionsleague/match/2049653--arsenal-vs-real-madrid/"
     },
     {
       "team": "glimt",
