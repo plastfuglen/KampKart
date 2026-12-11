@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:59:06+00:00",
+  "updated": "2026-12-11T11:24:42+00:00",
   "matches": [
     {
       "team": "kings",
@@ -1110,10 +1110,10 @@
       "team": "glimt",
       "date": "2026-05-09",
       "opponent": "Brann",
-      "city": "Bodø",
+      "city": "Oslo",
       "competition": "NM",
       "homeAway": "home",
-      "source": "glimt.no/resultater; UEFA fixture lists"
+      "source": "https://www.fotball.no/fotballdata/kamp/?fiksId=9171424"
     },
     {
       "team": "molde",
@@ -1441,10 +1441,10 @@
       "team": "glimt",
       "date": "2026-08-26",
       "opponent": "Fauske/Sprint",
-      "city": "Fauske",
+      "city": "Bodø",
       "competition": "NM",
       "homeAway": "away",
-      "source": "glimt.no/resultater; UEFA fixture lists"
+      "source": "https://www.fotball.no/fotballdata/kamp/?fiksId=9176873"
     },
     {
       "team": "viking",
